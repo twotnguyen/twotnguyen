@@ -82,7 +82,7 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "1e282a3d7a9be513a1ed29f9863d11f35247082f",
+      "headCommit": "3af200369ce039208702791573816c81db5f3f19",
       "loc_add": 1470,
       "loc_del": 0,
       "loc": 1470,
@@ -218,10 +218,10 @@
       "filtered": true
     },
     "aegis-ebs": {
-      "headCommit": "a4f6964b11864a99109d7461a4bb6ead5b3f6e07",
-      "loc_add": 55555,
-      "loc_del": 5936,
-      "loc": 49619,
+      "headCommit": "585f5764e31145262db7c9903d2863b746533519",
+      "loc_add": 59539,
+      "loc_del": 6387,
+      "loc": 53152,
       "filtered": true
     },
     "remove-green-web": {

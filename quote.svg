@@ -26,8 +26,8 @@
   <rect width="600" height="144" class="background"/>
   <rect x="12" y="16" width="4" height="112" class="accent-bar"/>
   <g>
-    <text x="45" y="48" class="quote-text"><tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">“</tspan>Happiness is a choice, not a result. Nothing will make you</text>
-  <text x="45" y="72" class="quote-text">happy until you choose to be happy.<tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">”</tspan></text>
+    <text x="45" y="48" class="quote-text"><tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">“</tspan>Every traveler has a home of his own, and he learns to</text>
+  <text x="45" y="72" class="quote-text">appreciate it the more from his wandering.<tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">”</tspan></text>
   </g>
-  <text x="560" y="108" text-anchor="end" class="author-text">- Ralph Marston</text>
+  <text x="560" y="108" text-anchor="end" class="author-text">- Charles Dickens</text>
 </svg>

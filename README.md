@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796022050117">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796022050117">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796022050117" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796137164864">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796137164864">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796137164864" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Happiness is a choice, not a result. Nothing will make you happy until you choose to be happy." - Ralph Marston](quote.svg?v=1796022050117)
+![Quote of the Day: "Every traveler has a home of his own, and he learns to appreciate it the more from his wandering." - Charles Dickens](quote.svg?v=1796137164864)
 
 _One must imagine a system happy._
 
