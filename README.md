@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796244255145">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796244255145">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796244255145" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796343647362">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796343647362">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796343647362" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Good code is its own best documentation." - Steve McConnell](quote.svg?v=1796244255145)
+![Quote of the Day: "Before software can be reusable it first has to be usable." - Ralph Johnson](quote.svg?v=1796343647362)
 
 _One must imagine a system happy._
 
