@@ -82,10 +82,10 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "a04d0248084553e8ab80436501040094acd4170e",
-      "loc_add": 1469,
+      "headCommit": "a9d6e1405aeb322a7cfbd9384760d8da116bba98",
+      "loc_add": 1476,
       "loc_del": 0,
-      "loc": 1469,
+      "loc": 1476,
       "filtered": true
     },
     "1-2-3-nguoi": {
@@ -232,10 +232,10 @@
       "filtered": true
     },
     "CMP381": {
-      "headCommit": "f0b104986509056f51b9a05e55d32c7296704310",
-      "loc_add": 2423,
-      "loc_del": 0,
-      "loc": 2423,
+      "headCommit": "cc71fc90003ab6bf0d051353f780b1a7667a4d29",
+      "loc_add": 14382,
+      "loc_del": 287,
+      "loc": 14095,
       "filtered": true
     },
     "nexgraph-2.0": {
