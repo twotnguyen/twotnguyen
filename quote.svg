@@ -26,8 +26,8 @@
   <rect width="600" height="144" class="background"/>
   <rect x="12" y="16" width="4" height="112" class="accent-bar"/>
   <g>
-    <text x="45" y="48" class="quote-text"><tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">“</tspan>A man with outward courage dares to die: a man with inner</text>
-  <text x="45" y="72" class="quote-text">courage dares to live.<tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">”</tspan></text>
+    <text x="45" y="48" class="quote-text"><tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">“</tspan>Nothing like a health problem to turn up the contrast dial for</text>
+  <text x="45" y="72" class="quote-text">the rest of life.<tspan fill="#cba6f7" font-family="Georgia, serif" font-size="20px" font-weight="bold">”</tspan></text>
   </g>
-  <text x="560" y="108" text-anchor="end" class="author-text">- Lao Tzu</text>
+  <text x="560" y="108" text-anchor="end" class="author-text">- Naval Ravikant</text>
 </svg>

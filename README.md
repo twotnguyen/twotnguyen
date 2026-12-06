@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796452990544">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796452990544">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796452990544" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1796538629251">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1796538629251">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1796538629251" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "A man with outward courage dares to die: a man with inner courage dares to live." - Lao Tzu](quote.svg?v=1796452990544)
+![Quote of the Day: "Nothing like a health problem to turn up the contrast dial for the rest of life." - Naval Ravikant](quote.svg?v=1796538629251)
 
 _One must imagine a system happy._
 
