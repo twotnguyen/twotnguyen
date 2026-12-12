@@ -82,7 +82,7 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "ab4757ebb4ea21f8a75a82618da6a1932e720cf3",
+      "headCommit": "f845ceb3869e1faef09f63a8b6bafc5c7e797c13",
       "loc_add": 1483,
       "loc_del": 0,
       "loc": 1483,
@@ -204,10 +204,10 @@
       "filtered": true
     },
     "nexgraph": {
-      "headCommit": "c54f57b95c108feb02880dcf7cfc881e00b996af",
-      "loc_add": 499347,
-      "loc_del": 41434,
-      "loc": 457913,
+      "headCommit": "7bcaf42a08bbcd2c439cd51483ce2591933bf3de",
+      "loc_add": 523110,
+      "loc_del": 68688,
+      "loc": 454422,
       "filtered": true
     },
     "periodic-table-3d": {
@@ -232,10 +232,10 @@
       "filtered": true
     },
     "CMP381": {
-      "headCommit": "8fc913441a8a2f32ed3ddf3b1eb5b7111cbe5581",
-      "loc_add": 14382,
+      "headCommit": "1f94e782575a6460fc13ac6ccc38e37ca26272f1",
+      "loc_add": 18562,
       "loc_del": 14382,
-      "loc": 0,
+      "loc": 4180,
       "filtered": true
     },
     "nexgraph-2.0": {
