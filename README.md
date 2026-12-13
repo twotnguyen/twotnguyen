@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797084303591">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797084303591">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797084303591" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797164538297">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797164538297">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797164538297" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "If you don't find the time, if you don't do the work, you don't get the results." - Arnold Schwarzenegger](quote.svg?v=1797084303591)
+![Quote of the Day: "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it." - Patrick McKenzie](quote.svg?v=1797164538297)
 
 _One must imagine a system happy._
 
