@@ -82,7 +82,7 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "af5e9cbcd702d35537df6fa25914489b48afe295",
+      "headCommit": "0733bd552b3b920098aa41d42f5c7757c232e98d",
       "loc_add": 1484,
       "loc_del": 0,
       "loc": 1484,
@@ -204,10 +204,10 @@
       "filtered": true
     },
     "nexgraph": {
-      "headCommit": "fd2530b05c83d00941ad4276f5bb3ba13cc02861",
-      "loc_add": 567035,
-      "loc_del": 70662,
-      "loc": 496373,
+      "headCommit": "45a67e8fd19b2cde6fee0569041172ca28814600",
+      "loc_add": 570592,
+      "loc_del": 71724,
+      "loc": 498868,
       "filtered": true
     },
     "periodic-table-3d": {
