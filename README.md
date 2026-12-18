@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797484087280">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797484087280">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797484087280" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797568399929">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797568399929">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797568399929" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Everything you've ever wanted is on the other side of fear." - George Addair](quote.svg?v=1797484087280)
+![Quote of the Day: "Know the rules well, so you can break them effectively." - Dalai Lama](quote.svg?v=1797568399929)
 
 _One must imagine a system happy._
 
