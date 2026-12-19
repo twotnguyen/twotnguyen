@@ -82,7 +82,7 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "91a2e25202ac2f7a53d9d4f9ce0ec6594dfffa70",
+      "headCommit": "8834c4ba27e3ae69901e048deb301f88773718b9",
       "loc_add": 1483,
       "loc_del": 0,
       "loc": 1483,
@@ -204,10 +204,10 @@
       "filtered": true
     },
     "nexgraph": {
-      "headCommit": "75b476e42aa399330ea57628bbedabb737dcea32",
-      "loc_add": 646506,
-      "loc_del": 78279,
-      "loc": 568227,
+      "headCommit": "cc3323dfcbe100865b5d0fece75f21c925d7ef0f",
+      "loc_add": 652213,
+      "loc_del": 78832,
+      "loc": 573381,
       "filtered": true
     },
     "periodic-table-3d": {
@@ -218,10 +218,10 @@
       "filtered": true
     },
     "aegis-ebs": {
-      "headCommit": "585f5764e31145262db7c9903d2863b746533519",
-      "loc_add": 59539,
-      "loc_del": 6387,
-      "loc": 53152,
+      "headCommit": "1a8ae3e39580e842e289a759fb7f6cb1bae93169",
+      "loc_add": 60849,
+      "loc_del": 6388,
+      "loc": 54461,
       "filtered": true
     },
     "remove-green-web": {
@@ -232,10 +232,10 @@
       "filtered": true
     },
     "CMP381": {
-      "headCommit": "1f94e782575a6460fc13ac6ccc38e37ca26272f1",
-      "loc_add": 18562,
-      "loc_del": 14382,
-      "loc": 4180,
+      "headCommit": "4c492e2bef39329f586508f81f1cd8c41e999725",
+      "loc_add": 43689,
+      "loc_del": 15127,
+      "loc": 28562,
       "filtered": true
     },
     "nexgraph-2.0": {
