@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797739722868">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797739722868">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797739722868" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797828031985">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797828031985">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797828031985" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "The only way to learn a new programming language is by writing programs in it." - Dennis Ritchie](quote.svg?v=1797739722868)
+![Quote of the Day: "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it." - Patrick McKenzie](quote.svg?v=1797828031985)
 
 _One must imagine a system happy._
 
