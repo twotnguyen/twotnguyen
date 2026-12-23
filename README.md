@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1797919053384">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1797919053384">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1797919053384" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798003071937">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798003071937">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798003071937" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Make it work, make it right, make it fast." - Kent Beck](quote.svg?v=1797919053384)
+![Quote of the Day: "People who bite the hand that feeds them usually lick the boot that kicks them." - Eric Hoffer](quote.svg?v=1798003071937)
 
 _One must imagine a system happy._
 
