@@ -82,10 +82,10 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "99dddb6eb226356618d6ce855c19984899c637a3",
-      "loc_add": 1483,
+      "headCommit": "93559de7f4be13643aed55114912dbb608334a5a",
+      "loc_add": 1484,
       "loc_del": 0,
-      "loc": 1483,
+      "loc": 1484,
       "filtered": true
     },
     "1-2-3-nguoi": {
@@ -204,10 +204,10 @@
       "filtered": true
     },
     "nexgraph": {
-      "headCommit": "cc3323dfcbe100865b5d0fece75f21c925d7ef0f",
-      "loc_add": 652213,
-      "loc_del": 78832,
-      "loc": 573381,
+      "headCommit": "984d000810be1cfafe8da550eb1651deff576e7b",
+      "loc_add": 658676,
+      "loc_del": 79016,
+      "loc": 579660,
       "filtered": true
     },
     "periodic-table-3d": {
@@ -218,10 +218,10 @@
       "filtered": true
     },
     "aegis-ebs": {
-      "headCommit": "9fefaf29e89db326b61606087fbb99a8b77cf42c",
-      "loc_add": 66537,
-      "loc_del": 6473,
-      "loc": 60064,
+      "headCommit": "407a1de7bc91a558dcdb6155afc789f2e2aa0f66",
+      "loc_add": 78934,
+      "loc_del": 7331,
+      "loc": 71603,
       "filtered": true
     },
     "remove-green-web": {
@@ -250,6 +250,13 @@
       "loc_add": 8416,
       "loc_del": 0,
       "loc": 8416,
+      "filtered": true
+    },
+    "LT_BAI_TAP_LOP": {
+      "headCommit": "e40a5b24f768b9bdd46355b11f269dfd72606406",
+      "loc_add": 5961,
+      "loc_del": 275,
+      "loc": 5686,
       "filtered": true
     }
   }
