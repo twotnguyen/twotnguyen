@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798175175085">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798175175085">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798175175085" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798261629322">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798261629322">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798261629322" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Measuring programming progress by lines of code is like measuring aircraft building progress by weight." - Bill Gates](quote.svg?v=1798175175085)
+![Quote of the Day: "If debugging is the process of removing software bugs, then programming must be the process of putting them in." - Edsger Dijkstra](quote.svg?v=1798261629322)
 
 _One must imagine a system happy._
 
