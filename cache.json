@@ -82,7 +82,7 @@
       "loc": 567
     },
     "twotnguyen": {
-      "headCommit": "4dd97bc9f3bec3084479ff6cc1f5273654360f35",
+      "headCommit": "7206a56b187cac77e07f339f09a128f044eb9b1b",
       "loc_add": 1491,
       "loc_del": 0,
       "loc": 1491,
@@ -204,10 +204,10 @@
       "filtered": true
     },
     "nexgraph": {
-      "headCommit": "6d94eae9d6f24cb80ffd49b17f726ae48cd9272a",
-      "loc_add": 932173,
-      "loc_del": 88578,
-      "loc": 843595,
+      "headCommit": "877a6b3a27121bf6287ce1f91159c26229677752",
+      "loc_add": 960714,
+      "loc_del": 94104,
+      "loc": 866610,
       "filtered": true
     },
     "periodic-table-3d": {
@@ -232,10 +232,10 @@
       "filtered": true
     },
     "CMP381": {
-      "headCommit": "4c492e2bef39329f586508f81f1cd8c41e999725",
-      "loc_add": 43689,
-      "loc_del": 15127,
-      "loc": 28562,
+      "headCommit": "64b3161992c9d964ed91bd1ed2d11686f6cb7638",
+      "loc_add": 98471,
+      "loc_del": 27147,
+      "loc": 71324,
       "filtered": true
     },
     "nexgraph-2.0": {
@@ -253,10 +253,10 @@
       "filtered": true
     },
     "LT_BAI_TAP_LOP": {
-      "headCommit": "e40a5b24f768b9bdd46355b11f269dfd72606406",
-      "loc_add": 5961,
+      "headCommit": "c7c88b5df66695c1740a6882d2588f5a1f3898db",
+      "loc_add": 7138,
       "loc_del": 275,
-      "loc": 5686,
+      "loc": 6863,
       "filtered": true
     }
   }
