@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798435427970">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798435427970">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798435427970" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798525601565">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798525601565">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798525601565" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "If debugging is the process of removing software bugs, then programming must be the process of putting them in." - Edsger Dijkstra](quote.svg?v=1798435427970)
+![Quote of the Day: "Everything is possible. The impossible just takes longer." - Dan Brown](quote.svg?v=1798525601565)
 
 _One must imagine a system happy._
 
