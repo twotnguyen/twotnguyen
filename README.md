@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798525601565">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798525601565">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798525601565" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798608699730">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798608699730">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798608699730" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Everything is possible. The impossible just takes longer." - Dan Brown](quote.svg?v=1798525601565)
+![Quote of the Day: "No snowflake ever falls in the wrong place." - Zen Proverb](quote.svg?v=1798608699730)
 
 _One must imagine a system happy._
 
