@@ -3,9 +3,9 @@
 # Hi, I'm Twot Nguyen 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798782827348">
-  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798782827348">
-  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798782827348" width="930">
+  <source media="(prefers-color-scheme: dark)" srcset="profile_dark.svg?v=1798867309290">
+  <source media="(prefers-color-scheme: light)" srcset="profile_light.svg?v=1798867309290">
+  <img alt="Twot Nguyen's developer profile" src="profile_dark.svg?v=1798867309290" width="930">
 </picture>
 
 Full-stack developer focused on the **TypeScript ecosystem**, robust web
@@ -47,7 +47,7 @@ Based in Ho Chi Minh City, Vietnam.
 
 <div align="center">
 
-![Quote of the Day: "Take into account that great love and great achievements involve great risk." - Dalai Lama](quote.svg?v=1798782827348)
+![Quote of the Day: "I must also have a dark side if I am to be whole." - Carl Jung](quote.svg?v=1798867309290)
 
 _One must imagine a system happy._
 
